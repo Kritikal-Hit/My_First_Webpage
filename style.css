@@ -1,0 +1,73 @@
+@font-face {
+  font-family: "Apple ][";
+  src: url("Apple\ ][.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NES";
+  src: url("nintendo-nes-font.otf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+#timer-box {
+  display: none;
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: #111;
+  color: #00ff00;
+  font-family: "NES";
+  font-size: 20px;
+  font-weight: bold;
+  padding: 10px 15px;
+  border: 2px solid #00ff00;
+  border-radius: 6px;
+  z-index: 1000;
+}
+#game-btn {
+  padding: 10px 18px;
+  font-size: 16px;
+  font-weight: bold;
+  font-family: "Apple ][";
+  letter-spacing: -0.1em;
+  cursor: pointer;
+  z-index: 1000;
+}
+.teleporting {
+  position: fixed;
+  background-color: #ffcc00;
+  border: 2px solid #000;
+  border-radius: 5px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  font-family: "Apple ][";
+  letter-spacing: -0.1em;
+}
+p {
+  font-family: "Apple ][";
+  letter-spacing: -0.1em;
+}
+h1 {
+  font-family: "NES";
+  color: darkred;
+}
+h2 {
+  font-family: "NES";
+  color: darkred;
+}
+li {
+  font-family: "Apple ][";
+}
+html {
+  background-color: #ffffff;
+  transition: filter 0.3s ease;
+}
+html.inverted {
+  filter: invert(1);
+}
+html.inverted img,
+html.inverted video {
+  filter: invert(1);
+}
