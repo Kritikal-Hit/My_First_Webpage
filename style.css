@@ -71,6 +71,6 @@ html.inverted img,
 html.inverted video {
   filter: invert(1);
 }
-hyperlink {
+.hyperlink {
   color: cyan;
 }
